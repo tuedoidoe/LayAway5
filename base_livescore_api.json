@@ -1143898,5 +1143898,806 @@
         "AwayTeam":"FCV Dender EH",
         "FTHG":1,
         "FTAG":2
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"17:00",
+        "Liga":"Spain - LaLiga",
+        "HomeTeam":"Sevilla",
+        "AwayTeam":"Malaga",
+        "FTHG":6,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"14:30",
+        "Liga":"Italy - Serie A",
+        "HomeTeam":"Venezia",
+        "AwayTeam":"Sassuolo",
+        "FTHG":2,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"16:45",
+        "Liga":"Italy - Serie A",
+        "HomeTeam":"Fiorentina",
+        "AwayTeam":"Cagliari",
+        "FTHG":3,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"16:30",
+        "Liga":"England - FA Cup: Round 2",
+        "HomeTeam":"Guiseley",
+        "AwayTeam":"Notts County",
+        "FTHG":2,
+        "FTAG":4
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"10:45",
+        "Liga":"Asia - AFC Champions League Elite: West",
+        "HomeTeam":"Pakhtakor Tashkent",
+        "AwayTeam":"Tractor FC",
+        "FTHG":3,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"13:00",
+        "Liga":"Asia - AFC Champions League Elite: West",
+        "HomeTeam":"Al Qadsiah",
+        "AwayTeam":"Al-Shamal",
+        "FTHG":3,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"13:00",
+        "Liga":"Asia - AFC Champions League Elite: West",
+        "HomeTeam":"Al-Wasl",
+        "AwayTeam":"Al Ittihad",
+        "FTHG":4,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"15:15",
+        "Liga":"Asia - AFC Champions League Elite: West",
+        "HomeTeam":"Al Hilal",
+        "AwayTeam":"Al-Ain",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"15:15",
+        "Liga":"Asia - AFC Champions League Elite: West",
+        "HomeTeam":"Al-Sadd",
+        "AwayTeam":"Al Quwa Al Jawiya",
+        "FTHG":6,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"15:15",
+        "Liga":"Asia - AFC Champions League Elite: West",
+        "HomeTeam":"Esteghlal",
+        "AwayTeam":"Neftchi Fargona",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"14:00",
+        "Liga":"Turkiye - Süper Lig",
+        "HomeTeam":"Kasımpaşa",
+        "AwayTeam":"Goztepe",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"17:15",
+        "Liga":"Portugal - Primeira Liga",
+        "HomeTeam":"Alverca",
+        "AwayTeam":"Moreirense",
+        "FTHG":4,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"10:40",
+        "Liga":"Saudi Arabia - Saudi Professional League",
+        "HomeTeam":"Abha",
+        "AwayTeam":"Al Kholood",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"17:00",
+        "Liga":"Scotland - Premiership",
+        "HomeTeam":"Hibernian",
+        "AwayTeam":"Rangers",
+        "FTHG":1,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"12:15",
+        "Liga":"Spain - LaLiga 2",
+        "HomeTeam":"Burgos CF",
+        "AwayTeam":"Cadiz",
+        "FTHG":4,
+        "FTAG":3
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"14:30",
+        "Liga":"Spain - LaLiga 2",
+        "HomeTeam":"Cordoba",
+        "AwayTeam":"Las Palmas",
+        "FTHG":4,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"16:45",
+        "Liga":"France - Ligue 2",
+        "HomeTeam":"Rodez",
+        "AwayTeam":"Reims",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"16:00",
+        "Liga":"Netherlands - Eerste Divisie",
+        "HomeTeam":"FC Dordrecht",
+        "AwayTeam":"Vitesse",
+        "FTHG":2,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"16:00",
+        "Liga":"Netherlands - Eerste Divisie",
+        "HomeTeam":"Jong AZ Alkmaar",
+        "AwayTeam":"TOP Oss",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"16:00",
+        "Liga":"Netherlands - Eerste Divisie",
+        "HomeTeam":"Jong FC Utrecht",
+        "AwayTeam":"Almere City FC",
+        "FTHG":3,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"16:00",
+        "Liga":"Netherlands - Eerste Divisie",
+        "HomeTeam":"Jong PSV",
+        "AwayTeam":"De Graafschap",
+        "FTHG":3,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"15:00",
+        "Liga":"Denmark - Superliga",
+        "HomeTeam":"Viborg",
+        "AwayTeam":"SoenderjyskE",
+        "FTHG":2,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"14:00",
+        "Liga":"Greece - Super League",
+        "HomeTeam":"Panetolikos",
+        "AwayTeam":"Atromitos",
+        "FTHG":2,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"14:00",
+        "Liga":"Croatia - HNL",
+        "HomeTeam":"Rijeka",
+        "AwayTeam":"NK Lokomotiva",
+        "FTHG":2,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"15:00",
+        "Liga":"Poland - Ekstraklasa",
+        "HomeTeam":"Wisla Plock",
+        "AwayTeam":"Slask Wroclaw",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"13:00",
+        "Liga":"Bulgaria - Parva Liga",
+        "HomeTeam":"Ludogorets Razgrad",
+        "AwayTeam":"Cherno More Varna",
+        "FTHG":4,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"12:00",
+        "Liga":"Romania - Liga 1",
+        "HomeTeam":"Sepsi OSK",
+        "AwayTeam":"Corvinul Hunedoara",
+        "FTHG":0,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"15:00",
+        "Liga":"Romania - Liga 1",
+        "HomeTeam":"Dinamo Bucuresti",
+        "AwayTeam":"Otelul Galati",
+        "FTHG":3,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"10:00",
+        "Liga":"International - Knockout Stages",
+        "HomeTeam":"Japan U17",
+        "AwayTeam":"France U17",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"14:09",
+        "Liga":"England - Baller League UK",
+        "HomeTeam":"Toma",
+        "AwayTeam":"Deportrio",
+        "FTHG":4,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"15:00",
+        "Liga":"England - Baller League UK",
+        "HomeTeam":"SDS FC",
+        "AwayTeam":"Clutch FC",
+        "FTHG":6,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"16:04",
+        "Liga":"England - Baller League UK",
+        "HomeTeam":"NDL FC",
+        "AwayTeam":"Prime FC",
+        "FTHG":3,
+        "FTAG":3
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"17:15",
+        "Liga":"England - Baller League UK",
+        "HomeTeam":"VZN FC",
+        "AwayTeam":"Gold Devils",
+        "FTHG":3,
+        "FTAG":3
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"18:13",
+        "Liga":"England - Baller League UK",
+        "HomeTeam":"Wembley Rangers",
+        "AwayTeam":"P17 FC",
+        "FTHG":5,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"19:18",
+        "Liga":"England - Baller League UK",
+        "HomeTeam":"RTG FC",
+        "AwayTeam":"N5 FC",
+        "FTHG":7,
+        "FTAG":6
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"09:30",
+        "Liga":"Albania - Kategoria Superiore",
+        "HomeTeam":"Vora",
+        "AwayTeam":"AF Elbasani",
+        "FTHG":1,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"12:00",
+        "Liga":"Albania - Kategoria Superiore",
+        "HomeTeam":"Skenderbeu",
+        "AwayTeam":"Teuta Durres",
+        "FTHG":1,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"14:30",
+        "Liga":"Albania - Kategoria Superiore",
+        "HomeTeam":"FC Dinamo City",
+        "AwayTeam":"Vllaznia",
+        "FTHG":3,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"07:30",
+        "Liga":"Azerbaijan - Premier League",
+        "HomeTeam":"Araz PFK",
+        "AwayTeam":"Qarabag FK",
+        "FTHG":1,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"12:00",
+        "Liga":"Azerbaijan - Premier League",
+        "HomeTeam":"Shafa",
+        "AwayTeam":"FK Neftchi",
+        "FTHG":0,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"09:00",
+        "Liga":"Bulgaria - Vtora Liga",
+        "HomeTeam":"PFC CSKA Sofia II",
+        "AwayTeam":"Pirin Blagoevgrad",
+        "FTHG":3,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"14:00",
+        "Liga":"Cyprus - 1st Division",
+        "HomeTeam":"Omonia Aradippou",
+        "AwayTeam":"Aris Limassol",
+        "FTHG":0,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"15:00",
+        "Liga":"Cyprus - 1st Division",
+        "HomeTeam":"Anorthosis",
+        "AwayTeam":"AEK Larnaca",
+        "FTHG":2,
+        "FTAG":3
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"15:00",
+        "Liga":"Cyprus - 1st Division",
+        "HomeTeam":"Omonia 29 Maiou",
+        "AwayTeam":"Omonia Nicosia",
+        "FTHG":1,
+        "FTAG":6
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"16:45",
+        "Liga":"England - National League: South",
+        "HomeTeam":"Chelmsford City",
+        "AwayTeam":"Hemel Hempstead",
+        "FTHG":3,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"10:00",
+        "Liga":"Greece - Super League 2",
+        "HomeTeam":"Nestos Chrysoupoli FC",
+        "AwayTeam":"Kalamaria",
+        "FTHG":3,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"10:00",
+        "Liga":"Greece - Super League 2",
+        "HomeTeam":"Pyrgos AFC",
+        "AwayTeam":"Athens Kallithea",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"10:00",
+        "Liga":"India - Indian Football League",
+        "HomeTeam":"Nagaland United",
+        "AwayTeam":"Chanmari FC",
+        "FTHG":2,
+        "FTAG":3
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"07:30",
+        "Liga":"Iran - Azadegan League",
+        "HomeTeam":"Mes Sungun",
+        "AwayTeam":"Naft Bandar Abbas",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"07:30",
+        "Liga":"Iran - Azadegan League",
+        "HomeTeam":"Niroye Zamini",
+        "AwayTeam":"Beasat Kermanshah",
+        "FTHG":0,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"08:00",
+        "Liga":"Iran - Azadegan League",
+        "HomeTeam":"Mes Kerman",
+        "AwayTeam":"Ario Islamshahr",
+        "FTHG":0,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"08:30",
+        "Liga":"Iran - Azadegan League",
+        "HomeTeam":"FC Fard",
+        "AwayTeam":"Foolad Novin",
+        "FTHG":0,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"08:30",
+        "Liga":"Iran - Azadegan League",
+        "HomeTeam":"Saipa",
+        "AwayTeam":"Pars Jonoubi Jam Bushehr",
+        "FTHG":2,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"09:30",
+        "Liga":"Iran - Azadegan League",
+        "HomeTeam":"Naft Masjed Soleyman FC",
+        "AwayTeam":"Mes Rafsanjan",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"10:00",
+        "Liga":"Iran - Azadegan League",
+        "HomeTeam":"Shahin Bandar Ameri",
+        "AwayTeam":"Naft Gachsaran",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"10:45",
+        "Liga":"Iran - Azadegan League",
+        "HomeTeam":"Shenavarsazi Qeshm",
+        "AwayTeam":"Havadar SC",
+        "FTHG":2,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"14:45",
+        "Liga":"Israel - Premier League",
+        "HomeTeam":"Maccabi Netanya",
+        "AwayTeam":"Maccabi Petach Tikva",
+        "FTHG":3,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"15:00",
+        "Liga":"Israel - Premier League",
+        "HomeTeam":"Bnei Sakhnin",
+        "AwayTeam":"Hapoel Tel Aviv",
+        "FTHG":0,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"14:00",
+        "Liga":"Israel - Liga Leumit",
+        "HomeTeam":"Bnei Yehuda Tel Aviv",
+        "AwayTeam":"Maccabi Kabilio Jaffa",
+        "FTHG":4,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"14:00",
+        "Liga":"Israel - Liga Leumit",
+        "HomeTeam":"Maccabi Herzliya",
+        "AwayTeam":"Hapoel Rishon LeZion",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"14:00",
+        "Liga":"Israel - Liga Leumit",
+        "HomeTeam":"Maccabi Kiryat Gat",
+        "AwayTeam":"Hapoel Kfar Shalem",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"14:00",
+        "Liga":"Israel - Liga Leumit",
+        "HomeTeam":"SC Kfar Kasem",
+        "AwayTeam":"Maccabi Bnei Reineh",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"16:45",
+        "Liga":"Italy - Serie C: Group C",
+        "HomeTeam":"Monopoli",
+        "AwayTeam":"Giugliano",
+        "FTHG":2,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"11:00",
+        "Liga":"Italy - Campionato Primavera 1",
+        "HomeTeam":"Cesena FC U20",
+        "AwayTeam":"Juventus U20",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"19:05",
+        "Liga":"Jamaica - Premier League",
+        "HomeTeam":"Molynes United",
+        "AwayTeam":"Humble Lions",
+        "FTHG":6,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"22:00",
+        "Liga":"Jamaica - Premier League",
+        "HomeTeam":"Racing United",
+        "AwayTeam":"Cavalier SC",
+        "FTHG":0,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"09:00",
+        "Liga":"Kosovo - Superleague",
+        "HomeTeam":"Drita",
+        "AwayTeam":"Dukagjini",
+        "FTHG":1,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"09:00",
+        "Liga":"Kosovo - Superleague",
+        "HomeTeam":"FC Prishtina",
+        "AwayTeam":"Gjilani",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"08:00",
+        "Liga":"North Macedonia - 1st League",
+        "HomeTeam":"Shkendija Haracine",
+        "AwayTeam":"FK Vardar Skopje",
+        "FTHG":0,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"09:00",
+        "Liga":"North Macedonia - 1st League",
+        "HomeTeam":"GFK Tikves Kavadarci",
+        "AwayTeam":"FK Sileks",
+        "FTHG":0,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"13:30",
+        "Liga":"Poland - I Liga",
+        "HomeTeam":"Polonia Bytom",
+        "AwayTeam":"Termalica Nieciecza",
+        "FTHG":0,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"15:00",
+        "Liga":"Portugal - Liga Portugal 2",
+        "HomeTeam":"Uniao de Leiria",
+        "AwayTeam":"Chaves",
+        "FTHG":2,
+        "FTAG":4
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"09:00",
+        "Liga":"Serbia - Super Liga",
+        "HomeTeam":"Radnicki Nis",
+        "AwayTeam":"FK IMT Beograd",
+        "FTHG":3,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"13:00",
+        "Liga":"Serbia - Super Liga",
+        "HomeTeam":"OFK Beograd",
+        "AwayTeam":"Cukaricki",
+        "FTHG":3,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"14:00",
+        "Liga":"Serbia - Prva Liga",
+        "HomeTeam":"Napredak",
+        "AwayTeam":"Javor",
+        "FTHG":1,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"12:00",
+        "Liga":"Spain - Primera Division RFEF: Group 1",
+        "HomeTeam":"Merida",
+        "AwayTeam":"Zamora",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"14:15",
+        "Liga":"Spain - Primera Division RFEF: Group 1",
+        "HomeTeam":"Mirandes",
+        "AwayTeam":"CD Extremadura 1924",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"08:00",
+        "Liga":"Spain - Primera Division RFEF: Group 2",
+        "HomeTeam":"Atletico Madrid B",
+        "AwayTeam":"Rayo Majadahonda",
+        "FTHG":2,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"16:30",
+        "Liga":"Spain - Primera Division RFEF: Group 2",
+        "HomeTeam":"Real Zaragoza",
+        "AwayTeam":"CDA Aguilas FC",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"09:00",
+        "Liga":"Thailand - Thai League",
+        "HomeTeam":"Prachuap FC",
+        "AwayTeam":"BG Pathum United",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"11:00",
+        "Liga":"Turkiye - 1st Lig",
+        "HomeTeam":"Igdir FK",
+        "AwayTeam":"Sivasspor",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"14:00",
+        "Liga":"Turkiye - 1st Lig",
+        "HomeTeam":"Esenler Erokspor",
+        "AwayTeam":"Pendikspor",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"14:00",
+        "Liga":"Turkiye - 1st Lig",
+        "HomeTeam":"Fatih Karagumruk",
+        "AwayTeam":"Van Spor Kulubu",
+        "FTHG":3,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"08:00",
+        "Liga":"Ukraine - Premier League",
+        "HomeTeam":"Veres Rivne",
+        "AwayTeam":"Livyi Bereg",
+        "FTHG":3,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"08:00",
+        "Liga":"Ukraine - Premier League",
+        "HomeTeam":"Zorya",
+        "AwayTeam":"Kudrivka",
+        "FTHG":3,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"08:00",
+        "Liga":"Vietnam - V-League",
+        "HomeTeam":"Da Nang",
+        "AwayTeam":"Viettel",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"20:00",
+        "Liga":"Bolivia - Primera Division",
+        "HomeTeam":"Blooming",
+        "AwayTeam":"Real Potosi",
+        "FTHG":0,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"20:00",
+        "Liga":"Bolivia - Primera Division",
+        "HomeTeam":"Independiente Petrolero",
+        "AwayTeam":"The Strongest",
+        "FTHG":3,
+        "FTAG":5
+    },
+    {
+        "Data":"2026-12-07",
+        "Hora":"20:00",
+        "Liga":"Bolivia - Primera Division",
+        "HomeTeam":"Nacional Potosi",
+        "AwayTeam":"San Antonio Bulo Bulo",
+        "FTHG":3,
+        "FTAG":0
     }
 ]
