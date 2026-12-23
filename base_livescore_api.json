@@ -1169287,5 +1169287,365 @@
         "AwayTeam":"Nam Dinh",
         "FTHG":1,
         "FTAG":3
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"17:00",
+        "Liga":"Italy - Super Cup",
+        "HomeTeam":"Inter",
+        "AwayTeam":"Lazio",
+        "FTHG":1,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"16:45",
+        "Liga":"England - League 1",
+        "HomeTeam":"Mansfield Town",
+        "AwayTeam":"Leyton Orient",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"15:45",
+        "Liga":"Portugal - Primeira Liga",
+        "HomeTeam":"SC Braga",
+        "AwayTeam":"Academico Viseu",
+        "FTHG":3,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"17:45",
+        "Liga":"Portugal - Primeira Liga",
+        "HomeTeam":"Sporting CP",
+        "AwayTeam":"Estoril",
+        "FTHG":3,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"16:00",
+        "Liga":"England - EFL Trophy: Knockout Stage",
+        "HomeTeam":"Barnet",
+        "AwayTeam":"Leicester City",
+        "FTHG":1,
+        "FTAG":5
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"16:00",
+        "Liga":"England - EFL Trophy: Knockout Stage",
+        "HomeTeam":"Luton Town",
+        "AwayTeam":"Crystal Palace U21",
+        "FTHG":5,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"16:00",
+        "Liga":"England - EFL Trophy: Knockout Stage",
+        "HomeTeam":"Wycombe Wanderers",
+        "AwayTeam":"Arsenal U21",
+        "FTHG":3,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"12:00",
+        "Liga":"Egypt - Premier League",
+        "HomeTeam":"Abo Qir Semad",
+        "AwayTeam":"Wadi Degla FC",
+        "FTHG":0,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"12:00",
+        "Liga":"Egypt - Premier League",
+        "HomeTeam":"Asyut Petroleum",
+        "AwayTeam":"ENPPI",
+        "FTHG":1,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"15:00",
+        "Liga":"Egypt - Premier League",
+        "HomeTeam":"Ghazl Al Mehalla",
+        "AwayTeam":"Al Mokawloon Al Arab",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"15:00",
+        "Liga":"Egypt - Premier League",
+        "HomeTeam":"National Bank",
+        "AwayTeam":"Olympic El Qanah FC",
+        "FTHG":2,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"16:00",
+        "Liga":"Algeria - Ligue 1",
+        "HomeTeam":"CR Belouizdad",
+        "AwayTeam":"JS Kabylie",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"12:00",
+        "Liga":"Azerbaijan - Premier League",
+        "HomeTeam":"Sumqayit",
+        "AwayTeam":"FC Kapaz",
+        "FTHG":2,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"16:45",
+        "Liga":"England - Isthmian League: North Division",
+        "HomeTeam":"Wroxham",
+        "AwayTeam":"Hashtag United",
+        "FTHG":1,
+        "FTAG":3
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"11:30",
+        "Liga":"Gabon - Championnat: Division 1",
+        "HomeTeam":"Cercle Mberi Sportif",
+        "AwayTeam":"Lozo",
+        "FTHG":3,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"08:30",
+        "Liga":"India - Super League",
+        "HomeTeam":"Bengaluru FC",
+        "AwayTeam":"Punjab FC",
+        "FTHG":0,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"11:00",
+        "Liga":"India - Super League",
+        "HomeTeam":"FC Goa",
+        "AwayTeam":"Mohun Bagan Super Giant",
+        "FTHG":2,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"05:30",
+        "Liga":"Indonesia - Super League",
+        "HomeTeam":"Dewa United",
+        "AwayTeam":"Bali United",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"05:30",
+        "Liga":"Indonesia - Super League",
+        "HomeTeam":"Malut United",
+        "AwayTeam":"PSS Sleman",
+        "FTHG":3,
+        "FTAG":3
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"05:30",
+        "Liga":"Indonesia - Super League",
+        "HomeTeam":"PSIM Yogyakarta",
+        "AwayTeam":"Garudayaksa FC",
+        "FTHG":3,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"09:00",
+        "Liga":"Indonesia - Super League",
+        "HomeTeam":"Persebaya Surabaya",
+        "AwayTeam":"Persik Kediri",
+        "FTHG":0,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"09:00",
+        "Liga":"Indonesia - Super League",
+        "HomeTeam":"Persijap Jepara",
+        "AwayTeam":"Persija Jakarta",
+        "FTHG":1,
+        "FTAG":4
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"07:30",
+        "Liga":"Iran - Azadegan League",
+        "HomeTeam":"Mes Kerman",
+        "AwayTeam":"Pars Jonoubi Jam Bushehr",
+        "FTHG":0,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"07:30",
+        "Liga":"Iran - Azadegan League",
+        "HomeTeam":"Saipa",
+        "AwayTeam":"FC Fard",
+        "FTHG":4,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"23:00",
+        "Liga":"Mexico - Women's Liga MX: Apertura Play-off",
+        "HomeTeam":"CF America W",
+        "AwayTeam":"Monterrey W",
+        "FTHG":3,
+        "FTAG":3
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"09:45",
+        "Liga":"Oman - Professional League",
+        "HomeTeam":"Al-Samail",
+        "AwayTeam":"Oman FC",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"10:10",
+        "Liga":"Oman - Professional League",
+        "HomeTeam":"Dhofar",
+        "AwayTeam":"Bahla",
+        "FTHG":3,
+        "FTAG":3
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"12:30",
+        "Liga":"Oman - Professional League",
+        "HomeTeam":"Al-Msnaa",
+        "AwayTeam":"Al-Seeb",
+        "FTHG":0,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"15:00",
+        "Liga":"Portugal - Liga Portugal 2",
+        "HomeTeam":"FC Porto B",
+        "AwayTeam":"Sporting CP B",
+        "FTHG":1,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"08:00",
+        "Liga":"Thailand - Thai League",
+        "HomeTeam":"Rayong FC",
+        "AwayTeam":"Sisaket United",
+        "FTHG":4,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"09:00",
+        "Liga":"Thailand - Thai League",
+        "HomeTeam":"Bangkok United",
+        "AwayTeam":"Chiangrai United",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"10:00",
+        "Liga":"Tunisia - Ligue I",
+        "HomeTeam":"Esperance",
+        "AwayTeam":"Zarzis",
+        "FTHG":3,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"08:30",
+        "Liga":"Turkiye - Turkiye Cup: Qualification",
+        "HomeTeam":"Konyaspor",
+        "AwayTeam":"Umraniyespor",
+        "FTHG":2,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"10:30",
+        "Liga":"Turkiye - Turkiye Cup: Qualification",
+        "HomeTeam":"Kasımpaşa",
+        "AwayTeam":"Malatya Yesilyurt Belediyespor",
+        "FTHG":5,
+        "FTAG":3
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"12:00",
+        "Liga":"Turkiye - Turkiye Cup: Qualification",
+        "HomeTeam":"Adana 1954",
+        "AwayTeam":"Amed Sportif",
+        "FTHG":1,
+        "FTAG":3
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"12:30",
+        "Liga":"Turkiye - Turkiye Cup: Qualification",
+        "HomeTeam":"İstanbul Başakşehir",
+        "AwayTeam":"Bursaspor",
+        "FTHG":2,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"14:30",
+        "Liga":"Turkiye - Turkiye Cup: Qualification",
+        "HomeTeam":"Fenerbahçe",
+        "AwayTeam":"24 Erzincanspor",
+        "FTHG":6,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"07:00",
+        "Liga":"Vietnam - V-League",
+        "HomeTeam":"Hoang Anh Gia Lai",
+        "AwayTeam":"Hong Linh Ha Tinh",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"08:00",
+        "Liga":"Vietnam - V-League",
+        "HomeTeam":"Ninh Binh FC",
+        "AwayTeam":"Viettel",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-22",
+        "Hora":"16:45",
+        "Liga":"Wales - JD Cymru Premier",
+        "HomeTeam":"Caernarfon",
+        "AwayTeam":"Haverfordwest",
+        "FTHG":0,
+        "FTAG":0
     }
 ]
