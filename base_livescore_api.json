@@ -1169647,5 +1169647,635 @@
         "AwayTeam":"Haverfordwest",
         "FTHG":0,
         "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"13:00",
+        "Liga":"Saudi Arabia - Super Cup",
+        "HomeTeam":"Al Nassr",
+        "AwayTeam":"Al Ahli",
+        "FTHG":3,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"16:30",
+        "Liga":"Scotland - Championship",
+        "HomeTeam":"Arbroath",
+        "AwayTeam":"Inverness CT",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"16:45",
+        "Liga":"Scotland - Championship",
+        "HomeTeam":"Ayr United",
+        "AwayTeam":"Greenock Morton",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"12:00",
+        "Liga":"Egypt - Premier League",
+        "HomeTeam":"Al Masry",
+        "AwayTeam":"El Gounah",
+        "FTHG":5,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"15:00",
+        "Liga":"Egypt - Premier League",
+        "HomeTeam":"El Zamalek",
+        "AwayTeam":"El Geish",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"15:00",
+        "Liga":"Egypt - Premier League",
+        "HomeTeam":"Smouha SC",
+        "AwayTeam":"Pyramids FC",
+        "FTHG":0,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"15:00",
+        "Liga":"Greece - Super League",
+        "HomeTeam":"Olympiacos",
+        "AwayTeam":"AEK Athens",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"06:30",
+        "Liga":"Japan - Emperor's Cup",
+        "HomeTeam":"Machida Zelvia",
+        "AwayTeam":"Kashiwa Reysol",
+        "FTHG":1,
+        "FTAG":4
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"06:30",
+        "Liga":"Japan - Emperor's Cup",
+        "HomeTeam":"Sanfrecce Hiroshima",
+        "AwayTeam":"Gamba Osaka",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"07:00",
+        "Liga":"Japan - Emperor's Cup",
+        "HomeTeam":"Shimizu S-Pulse",
+        "AwayTeam":"Kashima Antlers",
+        "FTHG":0,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"07:00",
+        "Liga":"Japan - Emperor's Cup",
+        "HomeTeam":"Yokohama FC",
+        "AwayTeam":"Yokohama F.Marinos",
+        "FTHG":2,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"09:30",
+        "Liga":"Albania - Kategoria Superiore",
+        "HomeTeam":"Laci",
+        "AwayTeam":"Skenderbeu",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"09:30",
+        "Liga":"Albania - Kategoria Superiore",
+        "HomeTeam":"Partizani",
+        "AwayTeam":"AF Elbasani",
+        "FTHG":3,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"14:30",
+        "Liga":"Albania - Kategoria Superiore",
+        "HomeTeam":"Vllaznia",
+        "AwayTeam":"Vora",
+        "FTHG":2,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"12:30",
+        "Liga":"Burkina Faso - Ligue 1",
+        "HomeTeam":"ASF Bobo-Dioulasso",
+        "AwayTeam":"AS Maya",
+        "FTHG":2,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"12:30",
+        "Liga":"Burkina Faso - Ligue 1",
+        "HomeTeam":"Majestic FC",
+        "AwayTeam":"AS Faso\/Yennenga",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"12:30",
+        "Liga":"Burkina Faso - Ligue 1",
+        "HomeTeam":"Real du Faso",
+        "AwayTeam":"Sporting Cascades",
+        "FTHG":2,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"12:30",
+        "Liga":"Burkina Faso - Ligue 1",
+        "HomeTeam":"US Forces Armees",
+        "AwayTeam":"Rahimo FC",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"11:30",
+        "Liga":"Cameroon - Elite 1",
+        "HomeTeam":"Colombe",
+        "AwayTeam":"Canon Sportif",
+        "FTHG":5,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"11:30",
+        "Liga":"Cameroon - Elite 1",
+        "HomeTeam":"Union SA",
+        "AwayTeam":"Gazelle",
+        "FTHG":4,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"23:00",
+        "Liga":"Costa Rica - Primera Division Apertura: Final Stage",
+        "HomeTeam":"LD Alajuelense",
+        "AwayTeam":"C.S. Cartagines",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"10:00",
+        "Liga":"Gabon - Championnat: Division 1",
+        "HomeTeam":"AS Pelican",
+        "AwayTeam":"CF Mounana",
+        "FTHG":3,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"11:30",
+        "Liga":"Gabon - Championnat: Division 1",
+        "HomeTeam":"FC Libreville",
+        "AwayTeam":"Union Sportive d'Oyem",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"11:30",
+        "Liga":"Gabon - Championnat: Division 1",
+        "HomeTeam":"Oyem AC",
+        "AwayTeam":"Missile FC",
+        "FTHG":2,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"11:30",
+        "Liga":"Gabon - Championnat: Division 1",
+        "HomeTeam":"US Bitam",
+        "AwayTeam":"Mangasport",
+        "FTHG":1,
+        "FTAG":3
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"11:30",
+        "Liga":"Gabon - Championnat: Division 1",
+        "HomeTeam":"Vautour",
+        "AwayTeam":"AS Stade Mandji",
+        "FTHG":2,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"12:00",
+        "Liga":"Gabon - Championnat: Division 1",
+        "HomeTeam":"Stade Migoveen de Lambarene",
+        "AwayTeam":"Ogooue",
+        "FTHG":0,
+        "FTAG":3
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"10:00",
+        "Liga":"Greece - Cup Final Stage",
+        "HomeTeam":"Aris",
+        "AwayTeam":"Niki Volou",
+        "FTHG":2,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"12:00",
+        "Liga":"Greece - Cup Final Stage",
+        "HomeTeam":"Kifisia FC",
+        "AwayTeam":"Kalamata",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"12:00",
+        "Liga":"Greece - Cup Final Stage",
+        "HomeTeam":"OFI Crete",
+        "AwayTeam":"Asteras Tripolis",
+        "FTHG":0,
+        "FTAG":3
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"14:00",
+        "Liga":"Greece - Cup Final Stage",
+        "HomeTeam":"PAOK FC",
+        "AwayTeam":"AE Larissa",
+        "FTHG":4,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"05:30",
+        "Liga":"Indonesia - Super League",
+        "HomeTeam":"Madura United",
+        "AwayTeam":"Persita Tangerang",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"09:00",
+        "Liga":"Indonesia - Super League",
+        "HomeTeam":"Persib Bandung",
+        "AwayTeam":"Bhayangkara FC",
+        "FTHG":0,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"08:30",
+        "Liga":"Iran - Persian Gulf Pro League",
+        "HomeTeam":"Mes Shahr Babak",
+        "AwayTeam":"Esteghlal Khuzestan",
+        "FTHG":0,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"08:45",
+        "Liga":"Iran - Persian Gulf Pro League",
+        "HomeTeam":"Malavan",
+        "AwayTeam":"Esteghlal",
+        "FTHG":1,
+        "FTAG":3
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"10:30",
+        "Liga":"Iran - Persian Gulf Pro League",
+        "HomeTeam":"Aluminium Arak",
+        "AwayTeam":"Tractor FC",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"07:30",
+        "Liga":"Iran - Azadegan League",
+        "HomeTeam":"Mes Sungun",
+        "AwayTeam":"Foolad Novin",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"07:30",
+        "Liga":"Iran - Azadegan League",
+        "HomeTeam":"Niroye Zamini",
+        "AwayTeam":"Naft Bandar Abbas",
+        "FTHG":0,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"08:30",
+        "Liga":"Iran - Azadegan League",
+        "HomeTeam":"Naft Gachsaran",
+        "AwayTeam":"Mes Rafsanjan",
+        "FTHG":2,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"08:30",
+        "Liga":"Iran - Azadegan League",
+        "HomeTeam":"Naft Masjed Soleyman FC",
+        "AwayTeam":"Havadar SC",
+        "FTHG":3,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"09:00",
+        "Liga":"Iran - Azadegan League",
+        "HomeTeam":"Shahin Bandar Ameri",
+        "AwayTeam":"Beasat Kermanshah",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"17:00",
+        "Liga":"Jamaica - Premier League",
+        "HomeTeam":"Portmore United",
+        "AwayTeam":"Cavalier SC",
+        "FTHG":2,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"17:00",
+        "Liga":"Jamaica - Premier League",
+        "HomeTeam":"Tivoli Gardens",
+        "AwayTeam":"Treasure Beach",
+        "FTHG":4,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"21:00",
+        "Liga":"Jamaica - Premier League",
+        "HomeTeam":"Waterhouse FC",
+        "AwayTeam":"Humble Lions",
+        "FTHG":6,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"10:00",
+        "Liga":"Jordan - Pro League",
+        "HomeTeam":"Al-Salt",
+        "AwayTeam":"Doqara",
+        "FTHG":2,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"13:00",
+        "Liga":"Jordan - Pro League",
+        "HomeTeam":"Al-Hussein SC",
+        "AwayTeam":"Shabab Al-Ordon",
+        "FTHG":1,
+        "FTAG":4
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"09:15",
+        "Liga":"Malaysia - Super League",
+        "HomeTeam":"Johor Darul Ta'zim FC",
+        "AwayTeam":"Selangor",
+        "FTHG":4,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"10:00",
+        "Liga":"Malaysia - Super League",
+        "HomeTeam":"Terengganu",
+        "AwayTeam":"Kuching FA",
+        "FTHG":3,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"13:00",
+        "Liga":"Morocco - Botola Pro",
+        "HomeTeam":"RS Berkane",
+        "AwayTeam":"Widad Temara",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"15:00",
+        "Liga":"Morocco - Botola Pro",
+        "HomeTeam":"MAS Fes",
+        "AwayTeam":"MAT Tetouan",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"17:00",
+        "Liga":"Morocco - Botola Pro",
+        "HomeTeam":"FAR Rabat",
+        "AwayTeam":"US Amal Tiznit",
+        "FTHG":2,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"15:00",
+        "Liga":"Portugal - Liga Portugal 2",
+        "HomeTeam":"Portimonense",
+        "AwayTeam":"Lusitania Lourosa",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"17:15",
+        "Liga":"Portugal - Liga Portugal 2",
+        "HomeTeam":"Tondela",
+        "AwayTeam":"Benfica B",
+        "FTHG":2,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"16:45",
+        "Liga":"Scotland - League 1",
+        "HomeTeam":"Alloa Athletic",
+        "AwayTeam":"East Fife",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"16:45",
+        "Liga":"Scotland - League 1",
+        "HomeTeam":"Ross County",
+        "AwayTeam":"Montrose",
+        "FTHG":0,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"16:45",
+        "Liga":"Scotland - League 2",
+        "HomeTeam":"Elgin City",
+        "AwayTeam":"Forfar Athletic",
+        "FTHG":0,
+        "FTAG":4
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"16:45",
+        "Liga":"Scotland - League 2",
+        "HomeTeam":"Stranraer",
+        "AwayTeam":"Annan Athletic",
+        "FTHG":2,
+        "FTAG":4
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"08:00",
+        "Liga":"Thailand - Thai League",
+        "HomeTeam":"Rasisalai United",
+        "AwayTeam":"Prachuap FC",
+        "FTHG":2,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"08:30",
+        "Liga":"Thailand - Thai League",
+        "HomeTeam":"Sukhothai FC",
+        "AwayTeam":"BG Pathum United",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"09:00",
+        "Liga":"Thailand - Thai League",
+        "HomeTeam":"Uthai Thani FC",
+        "AwayTeam":"Buriram United",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"10:00",
+        "Liga":"Tunisia - Ligue I",
+        "HomeTeam":"Avenir de La Marsa",
+        "AwayTeam":"Club Africain",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"07:00",
+        "Liga":"Turkiye - Turkiye Cup: Qualification",
+        "HomeTeam":"Bandirmaspor",
+        "AwayTeam":"Gençlerbirliği",
+        "FTHG":0,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"09:00",
+        "Liga":"Turkiye - Turkiye Cup: Qualification",
+        "HomeTeam":"Sivasspor",
+        "AwayTeam":"Samsunspor",
+        "FTHG":0,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"10:00",
+        "Liga":"Turkiye - Turkiye Cup: Qualification",
+        "HomeTeam":"Erzurumspor FK",
+        "AwayTeam":"Antalyaspor",
+        "FTHG":6,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"11:00",
+        "Liga":"Turkiye - Turkiye Cup: Qualification",
+        "HomeTeam":"Fatih Karagumruk",
+        "AwayTeam":"Rizespor",
+        "FTHG":2,
+        "FTAG":4
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"13:00",
+        "Liga":"Turkiye - Turkiye Cup: Qualification",
+        "HomeTeam":"Alanyaspor",
+        "AwayTeam":"Hekimoglu Trabzon",
+        "FTHG":3,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"14:30",
+        "Liga":"Turkiye - Turkiye Cup: Qualification",
+        "HomeTeam":"Galatasaray",
+        "AwayTeam":"Mus Spor",
+        "FTHG":7,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"09:50",
+        "Liga":"United Arab Emirates - Pro League",
+        "HomeTeam":"Al Ittihad Kalba",
+        "AwayTeam":"Baniyas",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"09:50",
+        "Liga":"United Arab Emirates - Pro League",
+        "HomeTeam":"Hatta",
+        "AwayTeam":"United FC",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-23",
+        "Hora":"12:35",
+        "Liga":"United Arab Emirates - Pro League",
+        "HomeTeam":"Ajman",
+        "AwayTeam":"Al-Wasl",
+        "FTHG":2,
+        "FTAG":2
     }
 ]
