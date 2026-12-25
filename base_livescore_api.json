@@ -1170277,5 +1170277,428 @@
         "AwayTeam":"Al-Wasl",
         "FTHG":2,
         "FTAG":2
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"12:00",
+        "Liga":"Egypt - Premier League",
+        "HomeTeam":"Al-Ittihad Alexandria",
+        "AwayTeam":"ZED FC",
+        "FTHG":2,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"15:00",
+        "Liga":"Egypt - Premier League",
+        "HomeTeam":"Ceramica Cleopatra",
+        "AwayTeam":"Al Ahly",
+        "FTHG":2,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"15:00",
+        "Liga":"Egypt - Premier League",
+        "HomeTeam":"Petrojet",
+        "AwayTeam":"Modern Sport FC",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"14:30",
+        "Liga":"Albania - Kategoria Superiore",
+        "HomeTeam":"FC Dinamo City",
+        "AwayTeam":"KF Tirana",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"14:30",
+        "Liga":"Albania - Kategoria Superiore",
+        "HomeTeam":"Teuta Durres",
+        "AwayTeam":"KF Egnatia",
+        "FTHG":3,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"12:30",
+        "Liga":"Burkina Faso - Ligue 1",
+        "HomeTeam":"CFFEB",
+        "AwayTeam":"FocuSport",
+        "FTHG":0,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"12:30",
+        "Liga":"Burkina Faso - Ligue 1",
+        "HomeTeam":"Sonabel",
+        "AwayTeam":"AS Douanes Ouagadougou",
+        "FTHG":2,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"12:30",
+        "Liga":"Burkina Faso - Ligue 1",
+        "HomeTeam":"US Comoe",
+        "AwayTeam":"Rail Club Kadiogo",
+        "FTHG":1,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"12:30",
+        "Liga":"Burkina Faso - Ligue 1",
+        "HomeTeam":"Vitesse FC",
+        "AwayTeam":"Salitas",
+        "FTHG":0,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"12:00",
+        "Liga":"Cameroon - Elite 1",
+        "HomeTeam":"APEJES FC",
+        "AwayTeam":"Coton Sport",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"09:30",
+        "Liga":"Egypt - 2. Division A",
+        "HomeTeam":"Al Nasr",
+        "AwayTeam":"Itesalat",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"09:30",
+        "Liga":"Egypt - 2. Division A",
+        "HomeTeam":"El Entag El Harby",
+        "AwayTeam":"FC Masar",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"09:30",
+        "Liga":"Egypt - 2. Division A",
+        "HomeTeam":"Haras El Hodood",
+        "AwayTeam":"Maleyeit Kafr El Zayiat",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"09:30",
+        "Liga":"Egypt - 2. Division A",
+        "HomeTeam":"Ismaily SC",
+        "AwayTeam":"Team FC",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"09:30",
+        "Liga":"Egypt - 2. Division A",
+        "HomeTeam":"La Viena FC",
+        "AwayTeam":"Baladiyyat Al-Mehalla",
+        "FTHG":0,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"09:30",
+        "Liga":"Egypt - 2. Division A",
+        "HomeTeam":"Tanta",
+        "AwayTeam":"Kahrbaa Alasmalia",
+        "FTHG":1,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"05:30",
+        "Liga":"Indonesia - Super League",
+        "HomeTeam":"Borneo FC Samarinda",
+        "AwayTeam":"Arema FC",
+        "FTHG":4,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"08:30",
+        "Liga":"Iran - Persian Gulf Pro League",
+        "HomeTeam":"Fajr Sepasi",
+        "AwayTeam":"Shams Azar Qazvin",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"08:30",
+        "Liga":"Iran - Persian Gulf Pro League",
+        "HomeTeam":"Zob Ahan",
+        "AwayTeam":"Kheybar Khorramabad",
+        "FTHG":1,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"10:00",
+        "Liga":"Iran - Persian Gulf Pro League",
+        "HomeTeam":"Paykan",
+        "AwayTeam":"Sepahan",
+        "FTHG":0,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"09:45",
+        "Liga":"Iran - Azadegan League",
+        "HomeTeam":"Shenavarsazi Qeshm",
+        "AwayTeam":"Ario Islamshahr",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"10:00",
+        "Liga":"Iraq - Iraq Stars League",
+        "HomeTeam":"Al Kahrabaa",
+        "AwayTeam":"Al-Mosul",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"12:30",
+        "Liga":"Iraq - Iraq Stars League",
+        "HomeTeam":"Al Talaba",
+        "AwayTeam":"Erbil",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"12:30",
+        "Liga":"Iraq - Iraq Stars League",
+        "HomeTeam":"Karbalaa",
+        "AwayTeam":"Diyala",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"14:00",
+        "Liga":"Israel - State Cup",
+        "HomeTeam":"Hapoel Ironi Akko",
+        "AwayTeam":"Maccabi Ahi Nazareth",
+        "FTHG":2,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"14:00",
+        "Liga":"Israel - State Cup",
+        "HomeTeam":"Ironi Nesher",
+        "AwayTeam":"Maccabi Bnei Reineh",
+        "FTHG":2,
+        "FTAG":5
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"14:00",
+        "Liga":"Israel - State Cup",
+        "HomeTeam":"Maccabi Yavne",
+        "AwayTeam":"Maccabi Herzliya",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"17:00",
+        "Liga":"Jamaica - Premier League",
+        "HomeTeam":"Dunbeholden",
+        "AwayTeam":"Arnett Gardens",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"17:00",
+        "Liga":"Jamaica - Premier League",
+        "HomeTeam":"Molynes United",
+        "AwayTeam":"Chapelton",
+        "FTHG":2,
+        "FTAG":3
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"17:00",
+        "Liga":"Jamaica - Premier League",
+        "HomeTeam":"Racing United",
+        "AwayTeam":"Mount Pleasant",
+        "FTHG":0,
+        "FTAG":3
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"17:00",
+        "Liga":"Jamaica - Premier League",
+        "HomeTeam":"Tru-Juice",
+        "AwayTeam":"Montego Bay United FC",
+        "FTHG":1,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"09:00",
+        "Liga":"Jordan - Pro League",
+        "HomeTeam":"Al-Jazeera",
+        "AwayTeam":"Al-Arabi",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"10:30",
+        "Liga":"Libya - Premier League: Group A",
+        "HomeTeam":"Al-Ahli Tripoli",
+        "AwayTeam":"Al-Madina",
+        "FTHG":2,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"10:00",
+        "Liga":"Libya - Premier League: Group B",
+        "HomeTeam":"Al Ta'awon SC",
+        "AwayTeam":"Military Union",
+        "FTHG":0,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"10:00",
+        "Liga":"Libya - Premier League: Group B",
+        "HomeTeam":"Darnes",
+        "AwayTeam":"Al-Akhdar",
+        "FTHG":3,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"13:00",
+        "Liga":"Libya - Premier League: Group B",
+        "HomeTeam":"Al-Tahaddi",
+        "AwayTeam":"Al Batnan",
+        "FTHG":2,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"15:00",
+        "Liga":"Morocco - Botola Pro",
+        "HomeTeam":"Raja Casablanca",
+        "AwayTeam":"Wydad Casablanca",
+        "FTHG":3,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"14:30",
+        "Liga":"Tanzania - Premier League",
+        "HomeTeam":"Dodoma Jiji FC",
+        "AwayTeam":"Young Africans",
+        "FTHG":0,
+        "FTAG":5
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"08:00",
+        "Liga":"Thailand - Thai League",
+        "HomeTeam":"Pattani FC",
+        "AwayTeam":"Chonburi",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"09:00",
+        "Liga":"Thailand - Thai League",
+        "HomeTeam":"Lamphun Warrior",
+        "AwayTeam":"Ratchaburi FC",
+        "FTHG":2,
+        "FTAG":3
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"10:00",
+        "Liga":"Tunisia - Ligue I",
+        "HomeTeam":"Olympique de Beja",
+        "AwayTeam":"CS Sfaxien",
+        "FTHG":2,
+        "FTAG":3
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"07:00",
+        "Liga":"Turkiye - Turkiye Cup: Qualification",
+        "HomeTeam":"Gaziantep FK",
+        "AwayTeam":"Balikesirspor",
+        "FTHG":5,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"09:00",
+        "Liga":"Turkiye - Turkiye Cup: Qualification",
+        "HomeTeam":"Keciorengucu",
+        "AwayTeam":"Kocaelispor",
+        "FTHG":2,
+        "FTAG":4
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"13:00",
+        "Liga":"Turkiye - Turkiye Cup: Qualification",
+        "HomeTeam":"Trabzonspor",
+        "AwayTeam":"Sebat Genclik Spor",
+        "FTHG":4,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"14:30",
+        "Liga":"Turkiye - Turkiye Cup: Qualification",
+        "HomeTeam":"Beşiktaş",
+        "AwayTeam":"Eskisehirspor",
+        "FTHG":5,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"09:50",
+        "Liga":"United Arab Emirates - Pro League",
+        "HomeTeam":"Al-Nasr SC",
+        "AwayTeam":"Khorfakkan",
+        "FTHG":3,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-24",
+        "Hora":"12:35",
+        "Liga":"United Arab Emirates - Pro League",
+        "HomeTeam":"Sharjah Cultural Club",
+        "AwayTeam":"Al-Ain",
+        "FTHG":1,
+        "FTAG":2
     }
 ]
