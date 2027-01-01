@@ -1175785,5 +1175785,284 @@
         "AwayTeam":"Baniyas",
         "FTHG":4,
         "FTAG":1
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"10:10",
+        "Liga":"Saudi Arabia - Saudi Professional League",
+        "HomeTeam":"Al Ettifaq",
+        "AwayTeam":"Al Feiha",
+        "FTHG":2,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"12:10",
+        "Liga":"Saudi Arabia - Saudi Professional League",
+        "HomeTeam":"Al Kholood",
+        "AwayTeam":"Al Hazm",
+        "FTHG":1,
+        "FTAG":3
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"14:00",
+        "Liga":"Saudi Arabia - Saudi Professional League",
+        "HomeTeam":"Al Ittihad",
+        "AwayTeam":"Al Taawoun",
+        "FTHG":2,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"05:00",
+        "Liga":"Australia - A-League",
+        "HomeTeam":"Central Coast Mariners",
+        "AwayTeam":"Melbourne City FC",
+        "FTHG":2,
+        "FTAG":5
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"02:15",
+        "Liga":"Australia - A-League Women",
+        "HomeTeam":"Central Coast Mariners W",
+        "AwayTeam":"Melbourne City FC W",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"09:30",
+        "Liga":"Egypt - 2. Division A",
+        "HomeTeam":"Team FC",
+        "AwayTeam":"Dayrot",
+        "FTHG":3,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"10:00",
+        "Liga":"Egypt - Cup",
+        "HomeTeam":"El Zamalek",
+        "AwayTeam":"ENPPI",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"08:15",
+        "Liga":"Iraq - Iraq Stars League",
+        "HomeTeam":"Al Karkh",
+        "AwayTeam":"Zakho",
+        "FTHG":1,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"08:15",
+        "Liga":"Iraq - Iraq Stars League",
+        "HomeTeam":"Duhok",
+        "AwayTeam":"Al Kahrabaa",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"10:30",
+        "Liga":"Iraq - Iraq Stars League",
+        "HomeTeam":"Al-Gharraf",
+        "AwayTeam":"Al-Karma",
+        "FTHG":0,
+        "FTAG":3
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"13:00",
+        "Liga":"Iraq - Iraq Stars League",
+        "HomeTeam":"Naft Maysan",
+        "AwayTeam":"Karbalaa",
+        "FTHG":2,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"17:00",
+        "Liga":"Jamaica - Premier League",
+        "HomeTeam":"Cavalier SC",
+        "AwayTeam":"Mount Pleasant",
+        "FTHG":0,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"17:00",
+        "Liga":"Jamaica - Premier League",
+        "HomeTeam":"Portmore United",
+        "AwayTeam":"Arnett Gardens",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"17:00",
+        "Liga":"Jamaica - Premier League",
+        "HomeTeam":"Racing United",
+        "AwayTeam":"Molynes United",
+        "FTHG":3,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"17:00",
+        "Liga":"Jamaica - Premier League",
+        "HomeTeam":"Tivoli Gardens",
+        "AwayTeam":"Tru-Juice",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"09:00",
+        "Liga":"Jordan - Pro League",
+        "HomeTeam":"Doqara",
+        "AwayTeam":"Ramtha SC",
+        "FTHG":1,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"12:30",
+        "Liga":"Libya - Premier League: Group A",
+        "HomeTeam":"Al-Shomooa",
+        "AwayTeam":"Assabah SC",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"10:00",
+        "Liga":"Libya - Premier League: Group B",
+        "HomeTeam":"Al Sadaqa",
+        "AwayTeam":"Al Jadida",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"10:30",
+        "Liga":"Libya - Premier League: Group B",
+        "HomeTeam":"Khaleej Sart",
+        "AwayTeam":"Al-Tahaddi",
+        "FTHG":1,
+        "FTAG":3
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"13:00",
+        "Liga":"Libya - Premier League: Group B",
+        "HomeTeam":"Al-Hilal",
+        "AwayTeam":"Al Ahli Benghazi",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"12:00",
+        "Liga":"Northern Ireland - Championship",
+        "HomeTeam":"Ards",
+        "AwayTeam":"Ballinamallard United",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"12:00",
+        "Liga":"Northern Ireland - Championship",
+        "HomeTeam":"Strabane Athletic",
+        "AwayTeam":"Warrenpoint Town",
+        "FTHG":0,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"09:45",
+        "Liga":"Oman - Professional League",
+        "HomeTeam":"Sur",
+        "AwayTeam":"Dhofar",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"12:20",
+        "Liga":"Oman - Professional League",
+        "HomeTeam":"Sohar",
+        "AwayTeam":"Saham",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"08:00",
+        "Liga":"Portugal - Portugal Cup: Round 5",
+        "HomeTeam":"Felgueiras 1932",
+        "AwayTeam":"CF Estrela da Amadora",
+        "FTHG":2,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"10:15",
+        "Liga":"Tanzania - Premier League",
+        "HomeTeam":"Polisi Tanzania FC",
+        "AwayTeam":"Simba SC",
+        "FTHG":0,
+        "FTAG":2
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"09:30",
+        "Liga":"Wales - JD Cymru Premier",
+        "HomeTeam":"Airbus UK Broughton",
+        "AwayTeam":"Connah's Quay",
+        "FTHG":0,
+        "FTAG":3
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"09:30",
+        "Liga":"Wales - JD Cymru Premier",
+        "HomeTeam":"Cardiff Met University",
+        "AwayTeam":"Barry Town",
+        "FTHG":4,
+        "FTAG":0
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"09:30",
+        "Liga":"Wales - JD Cymru Premier",
+        "HomeTeam":"TNS",
+        "AwayTeam":"Holywell Town",
+        "FTHG":4,
+        "FTAG":1
+    },
+    {
+        "Data":"2026-12-31",
+        "Hora":"11:30",
+        "Liga":"Wales - JD Cymru Premier",
+        "HomeTeam":"Ammanford",
+        "AwayTeam":"Trefelin BGC",
+        "FTHG":1,
+        "FTAG":3
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"01:00",
+        "Liga":"Australia - A-League",
+        "HomeTeam":"Auckland FC",
+        "AwayTeam":"Adelaide United",
+        "FTHG":1,
+        "FTAG":2
     }
 ]
