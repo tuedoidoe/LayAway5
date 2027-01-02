@@ -1176058,11 +1176058,524 @@
     },
     {
         "Data":"2027-01-01",
+        "Hora":"17:00",
+        "Liga":"England - Premier League",
+        "HomeTeam":"Leeds United",
+        "AwayTeam":"Everton",
+        "FTHG":3,
+        "FTAG":1
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"09:30",
+        "Liga":"England - Championship",
+        "HomeTeam":"Millwall",
+        "AwayTeam":"Wolves",
+        "FTHG":2,
+        "FTAG":0
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - Championship",
+        "HomeTeam":"Birmingham City",
+        "AwayTeam":"Portsmouth",
+        "FTHG":2,
+        "FTAG":1
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - Championship",
+        "HomeTeam":"Bristol City",
+        "AwayTeam":"West Ham United",
+        "FTHG":1,
+        "FTAG":2
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - Championship",
+        "HomeTeam":"Derby County",
+        "AwayTeam":"Blackburn Rovers",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - Championship",
+        "HomeTeam":"Middlesbrough",
+        "AwayTeam":"Preston North End",
+        "FTHG":7,
+        "FTAG":1
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - Championship",
+        "HomeTeam":"Norwich City",
+        "AwayTeam":"Lincoln City",
+        "FTHG":3,
+        "FTAG":0
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - Championship",
+        "HomeTeam":"Southampton",
+        "AwayTeam":"Cardiff City",
+        "FTHG":2,
+        "FTAG":1
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - Championship",
+        "HomeTeam":"Swansea City",
+        "AwayTeam":"Charlton Athletic",
+        "FTHG":3,
+        "FTAG":1
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - Championship",
+        "HomeTeam":"Watford",
+        "AwayTeam":"QPR",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - Championship",
+        "HomeTeam":"West Bromwich Albion",
+        "AwayTeam":"Stoke City",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - Championship",
+        "HomeTeam":"Wrexham",
+        "AwayTeam":"Bolton Wanderers",
+        "FTHG":1,
+        "FTAG":2
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"14:30",
+        "Liga":"England - Championship",
+        "HomeTeam":"Burnley",
+        "AwayTeam":"Sheffield United",
+        "FTHG":4,
+        "FTAG":2
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - League 1",
+        "HomeTeam":"AFC Wimbledon",
+        "AwayTeam":"Peterborough United",
+        "FTHG":0,
+        "FTAG":3
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - League 1",
+        "HomeTeam":"Barnsley",
+        "AwayTeam":"Notts County",
+        "FTHG":1,
+        "FTAG":2
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - League 1",
+        "HomeTeam":"Blackpool",
+        "AwayTeam":"Doncaster Rovers",
+        "FTHG":2,
+        "FTAG":2
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - League 1",
+        "HomeTeam":"Bromley",
+        "AwayTeam":"Stevenage",
+        "FTHG":1,
+        "FTAG":2
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - League 1",
+        "HomeTeam":"Leyton Orient",
+        "AwayTeam":"Oxford United",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - League 1",
+        "HomeTeam":"Reading",
+        "AwayTeam":"MK Dons",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - League 1",
+        "HomeTeam":"Sheffield Wednesday",
+        "AwayTeam":"Huddersfield Town",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - League 1",
+        "HomeTeam":"Wigan Athletic",
+        "AwayTeam":"Bradford City",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - League 1",
+        "HomeTeam":"Wycombe Wanderers",
+        "AwayTeam":"Leicester City",
+        "FTHG":0,
+        "FTAG":2
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - League 2",
+        "HomeTeam":"Accrington Stanley",
+        "AwayTeam":"Shrewsbury Town",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - League 2",
+        "HomeTeam":"Crewe Alexandra",
+        "AwayTeam":"Oldham Athletic",
+        "FTHG":1,
+        "FTAG":2
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - League 2",
+        "HomeTeam":"Grimsby Town",
+        "AwayTeam":"Tranmere Rovers",
+        "FTHG":3,
+        "FTAG":2
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - League 2",
+        "HomeTeam":"Newport County",
+        "AwayTeam":"Barnet",
+        "FTHG":2,
+        "FTAG":0
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - League 2",
+        "HomeTeam":"Port Vale",
+        "AwayTeam":"Fleetwood Town",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - League 2",
+        "HomeTeam":"Rochdale",
+        "AwayTeam":"Chesterfield",
+        "FTHG":0,
+        "FTAG":2
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - League 2",
+        "HomeTeam":"Walsall",
+        "AwayTeam":"Cheltenham Town",
+        "FTHG":3,
+        "FTAG":2
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"England - League 2",
+        "HomeTeam":"York City",
+        "AwayTeam":"Salford City",
+        "FTHG":1,
+        "FTAG":2
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"09:50",
+        "Liga":"Saudi Arabia - Saudi Professional League",
+        "HomeTeam":"Abha",
+        "AwayTeam":"Al Fateh",
+        "FTHG":2,
+        "FTAG":0
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"11:00",
+        "Liga":"Saudi Arabia - Saudi Professional League",
+        "HomeTeam":"NEOM SC",
+        "AwayTeam":"Al Ahli",
+        "FTHG":2,
+        "FTAG":2
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"13:30",
+        "Liga":"Saudi Arabia - Saudi Professional League",
+        "HomeTeam":"Al Nassr",
+        "AwayTeam":"Al Hilal",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2027-01-01",
         "Hora":"01:00",
         "Liga":"Australia - A-League",
         "HomeTeam":"Auckland FC",
         "AwayTeam":"Adelaide United",
         "FTHG":1,
         "FTAG":2
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"05:00",
+        "Liga":"Australia - A-League",
+        "HomeTeam":"Western Sydney Wanderers FC",
+        "AwayTeam":"Macarthur FC",
+        "FTHG":3,
+        "FTAG":1
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"03:00",
+        "Liga":"Australia - A-League Women",
+        "HomeTeam":"Newcastle Jets W",
+        "AwayTeam":"Wellington Phoenix W",
+        "FTHG":1,
+        "FTAG":2
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"04:00",
+        "Liga":"Hong Kong - Premier League",
+        "HomeTeam":"North District",
+        "AwayTeam":"Eastern Sports Club",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"10:30",
+        "Liga":"Iraq - Iraq Stars League",
+        "HomeTeam":"Ghaz Al-Shamal SC",
+        "AwayTeam":"Diyala",
+        "FTHG":1,
+        "FTAG":3
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"10:00",
+        "Liga":"Israel - Liga Leumit",
+        "HomeTeam":"Bnei Yehuda Tel Aviv",
+        "AwayTeam":"Hapoel Ironi Akko",
+        "FTHG":3,
+        "FTAG":2
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"10:00",
+        "Liga":"Israel - Liga Leumit",
+        "HomeTeam":"Hapoel Kfar Saba",
+        "AwayTeam":"Maccabi Herzliya",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"10:00",
+        "Liga":"Israel - Liga Leumit",
+        "HomeTeam":"Hapoel Raanana",
+        "AwayTeam":"Hapoel Afula",
+        "FTHG":0,
+        "FTAG":1
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"10:00",
+        "Liga":"Israel - Liga Leumit",
+        "HomeTeam":"Maccabi Ahi Nazareth",
+        "AwayTeam":"Maccabi Kabilio Jaffa",
+        "FTHG":1,
+        "FTAG":1
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"10:00",
+        "Liga":"Israel - Liga Leumit",
+        "HomeTeam":"Maccabi Kiryat Gat",
+        "AwayTeam":"Ironi Modiin",
+        "FTHG":0,
+        "FTAG":2
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"10:30",
+        "Liga":"Libya - Premier League: Group A",
+        "HomeTeam":"Al-Ittihad",
+        "AwayTeam":"Al Watan",
+        "FTHG":3,
+        "FTAG":0
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"13:30",
+        "Liga":"Libya - Premier League: Group A",
+        "HomeTeam":"Al Malaab El Libby",
+        "AwayTeam":"Al Bashaer",
+        "FTHG":1,
+        "FTAG":2
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"09:30",
+        "Liga":"Libya - Premier League: Group B",
+        "HomeTeam":"Al Batnan",
+        "AwayTeam":"Al Sharara",
+        "FTHG":2,
+        "FTAG":1
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"10:00",
+        "Liga":"Libya - Premier League: Group B",
+        "HomeTeam":"Al-Akhdar",
+        "AwayTeam":"Al Ta'awon SC",
+        "FTHG":1,
+        "FTAG":0
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"13:00",
+        "Liga":"Libya - Premier League: Group B",
+        "HomeTeam":"Al-Nasr",
+        "AwayTeam":"Darnes",
+        "FTHG":3,
+        "FTAG":1
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"10:30",
+        "Liga":"Northern Ireland - Championship",
+        "HomeTeam":"Harland & Wolff Welders FC",
+        "AwayTeam":"Glenavon",
+        "FTHG":0,
+        "FTAG":2
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"12:00",
+        "Liga":"Northern Ireland - Championship",
+        "HomeTeam":"Newington FC",
+        "AwayTeam":"Armagh",
+        "FTHG":3,
+        "FTAG":1
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"13:00",
+        "Liga":"Northern Ireland - Championship",
+        "HomeTeam":"Newry City AFC",
+        "AwayTeam":"Rathfriland Rangers",
+        "FTHG":3,
+        "FTAG":1
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"16:45",
+        "Liga":"Northern Ireland - Championship",
+        "HomeTeam":"Loughgall",
+        "AwayTeam":"Queen's University",
+        "FTHG":2,
+        "FTAG":0
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"10:00",
+        "Liga":"Tanzania - Premier League",
+        "HomeTeam":"Coastal Union",
+        "AwayTeam":"Mbeya City",
+        "FTHG":2,
+        "FTAG":0
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"11:30",
+        "Liga":"Wales - JD Cymru Premier",
+        "HomeTeam":"Briton Ferry",
+        "AwayTeam":"Haverfordwest",
+        "FTHG":2,
+        "FTAG":1
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"11:30",
+        "Liga":"Wales - JD Cymru Premier",
+        "HomeTeam":"Flint Town United",
+        "AwayTeam":"Llandudno FC",
+        "FTHG":3,
+        "FTAG":2
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"11:30",
+        "Liga":"Wales - JD Cymru Premier",
+        "HomeTeam":"Penybont",
+        "AwayTeam":"Cambrian & Clydach",
+        "FTHG":4,
+        "FTAG":0
+    },
+    {
+        "Data":"2027-01-01",
+        "Hora":"14:15",
+        "Liga":"Wales - JD Cymru Premier",
+        "HomeTeam":"Colwyn Bay",
+        "AwayTeam":"Caernarfon",
+        "FTHG":3,
+        "FTAG":0
+    },
+    {
+        "Data":"2027-01-02",
+        "Hora":"01:00",
+        "Liga":"Australia - A-League",
+        "HomeTeam":"Wellington Phoenix",
+        "AwayTeam":"Newcastle Jets",
+        "FTHG":2,
+        "FTAG":3
     }
 ]
